@@ -1,0 +1,44 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "thaumaturge"
+    }
+  ],
+  "type": "thaumaturge:infusion",
+  "aspects": [
+    {
+      "aspect": "thaumaturge:praecantatio",
+      "amount": 40
+    },
+    {
+      "aspect": "thaumaturge:herba",
+      "amount": 20
+    },
+    {
+      "aspect": "thaumaturge:permutatio",
+      "amount": 20
+    },
+    {
+      "aspect": "thaumaturge:alienis",
+      "amount": 20
+    }
+  ],
+  "catalyst": "thaumaturge:essentia_reservoir",
+  "components": [
+    "thaumaturge:centrifuge",
+    "apimancy:unusual_pollen",
+    "apimancy:phased_pollen",
+    "apimancy:dimensional_singularity",
+    "apimancy:unusual_pollen",
+    "apimancy:phased_pollen"
+  ],
+  "instability": 6,
+  "research": {
+    "entry": "apimancy:apimancers_drainer"
+  },
+  "result": {
+    "id": "apimancy:apimancers_drainer",
+    "count": 1
+  }
+}

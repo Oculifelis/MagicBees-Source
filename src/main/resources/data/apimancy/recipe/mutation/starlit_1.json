@@ -1,0 +1,16 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "forbidden_arcanus"
+    }
+  ],
+  "type": "complicated_bees:mutation",
+  "chance": 0.03,
+  "first": "apimancy:arcanus",
+  "result": "apimancy:starlit",
+  "second": "apimancy:supernatural",
+  "conditions": {
+    "complicated_bees:nighttime": {}
+  }
+}

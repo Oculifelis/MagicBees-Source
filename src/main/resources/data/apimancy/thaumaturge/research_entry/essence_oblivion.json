@@ -1,0 +1,60 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "thaumaturge"
+    }
+  ],
+  "category": "apimancy:apimancy",
+  "name": "research.apimancy.essence_oblivion.title",
+  "parents": [
+    "apimancy:dimensional_singularity"
+  ],
+  "column": -3,
+  "row": 3,
+  "icons": [
+    "apimancy:essence_scornful_oblivion"
+  ],
+  "stages": [
+    {
+      "text": "research.apimancy.essence_oblivion.stage_0",
+      "required_knowledge": [
+        {
+          "type": "theory",
+          "category": "thaumaturge:alchemy",
+          "amount": 1
+        },
+        {
+          "type": "observation",
+          "category": "thaumaturge:alchemy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "text": "research.apimancy.essence_oblivion.stage_1",
+      "recipes": [
+        "apimancy:thaumaturge/arcane/essence_scornful_oblivion",
+        "apimancy:oblivion_frame"
+      ]
+    }
+  ],
+  "note_aspects": [
+    {
+      "aspect": "thaumaturge:vacuos",
+      "amount": 6
+    },
+    {
+      "aspect": "thaumaturge:desiderium",
+      "amount": 4
+    },
+    {
+      "aspect": "thaumaturge:alienis",
+      "amount": 4
+    }
+  ],
+  "complexity": 3,
+  "meta": [
+    "hidden"
+  ]
+}

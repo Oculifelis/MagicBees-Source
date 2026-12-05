@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "apimancy:essence_fickle_permanence",
+    "apimancy:magic_frame"
+  ],
+  "result": {
+    "id": "apimancy:metabolic_frame",
+    "count": 1
+  }
+}

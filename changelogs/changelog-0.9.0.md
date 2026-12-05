@@ -1,0 +1,3 @@
+- Changed the mod id from magicbees to apimancy
+- Removed support for worlds saved with earlier versions
+- Fixed world loading failing with Botania Revived

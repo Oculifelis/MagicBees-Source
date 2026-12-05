@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:block",
+  "random_sequence": "apimancy:blocks/effect_jar",
+  "pools": [
+    {
+      "rolls": 1,
+      "bonus_rolls": 0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "apimancy:effect_jar"
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ]
+    }
+  ]
+}

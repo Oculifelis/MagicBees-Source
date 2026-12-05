@@ -1,0 +1,16 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "evilcraft"
+    }
+  ],
+  "type": "complicated_bees:mutation",
+  "chance": 0.08,
+  "first": "apimancy:hateful",
+  "result": "apimancy:sanguine",
+  "second": "apimancy:spiteful",
+  "conditions": {
+    "complicated_bees:nighttime": {}
+  }
+}

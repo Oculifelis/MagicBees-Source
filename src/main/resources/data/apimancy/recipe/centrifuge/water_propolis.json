@@ -1,0 +1,16 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "thaumaturge"
+    }
+  ],
+  "type": "complicated_bees:centrifuge",
+  "input": "apimancy:water_propolis",
+  "outputs": [
+    {
+      "chance": 0.9,
+      "item": "apimancy:water_dust"
+    }
+  ]
+}

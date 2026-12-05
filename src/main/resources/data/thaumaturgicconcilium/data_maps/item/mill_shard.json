@@ -7,22 +7,22 @@
   ],
   "replace": false,
   "values": {
-    "magicbees:air_dust": {
+    "apimancy:air_dust": {
       "aspect": "thaumaturge:aer"
     },
-    "magicbees:earth_dust": {
+    "apimancy:earth_dust": {
       "aspect": "thaumaturge:terra"
     },
-    "magicbees:fire_dust": {
+    "apimancy:fire_dust": {
       "aspect": "thaumaturge:ignis"
     },
-    "magicbees:water_dust": {
+    "apimancy:water_dust": {
       "aspect": "thaumaturge:aqua"
     },
-    "magicbees:order_dust": {
+    "apimancy:order_dust": {
       "aspect": "thaumaturge:ordo"
     },
-    "magicbees:chaos_dust": {
+    "apimancy:chaos_dust": {
       "aspect": "thaumaturge:perditio"
     }
   }

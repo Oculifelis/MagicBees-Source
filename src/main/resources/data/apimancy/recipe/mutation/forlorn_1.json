@@ -1,0 +1,7 @@
+{
+  "type": "complicated_bees:mutation",
+  "chance": 0.06,
+  "first": "apimancy:nameless",
+  "result": "apimancy:forlorn",
+  "second": "apimancy:abandoned"
+}

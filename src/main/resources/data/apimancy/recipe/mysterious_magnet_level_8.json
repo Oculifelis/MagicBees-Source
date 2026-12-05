@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " d ",
+    "mSm",
+    " B "
+  ],
+  "key": {
+    "d": "minecraft:diamond",
+    "S": "apimancy:dimensional_singularity",
+    "B": "minecraft:redstone_block",
+    "m": {
+      "neoforge:ingredient_type": "neoforge:components",
+      "items": "apimancy:mysterious_magnet",
+      "components": {
+        "apimancy:magnet_level": 7
+      }
+    }
+  },
+  "result": {
+    "id": "apimancy:mysterious_magnet",
+    "count": 1,
+    "components": {
+      "apimancy:magnet_level": 8
+    }
+  }
+}

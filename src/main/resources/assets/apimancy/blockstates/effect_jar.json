@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "apimancy:block/effect_jar"
+    }
+  }
+}

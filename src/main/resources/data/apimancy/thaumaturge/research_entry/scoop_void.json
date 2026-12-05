@@ -1,0 +1,60 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "thaumaturge"
+    }
+  ],
+  "category": "apimancy:apimancy",
+  "name": "research.apimancy.scoop_void.title",
+  "parents": [
+    "apimancy:scoop",
+    "thaumaturge:base_eldritch"
+  ],
+  "column": -4,
+  "row": -4,
+  "icons": [
+    "apimancy:void_scoop"
+  ],
+  "stages": [
+    {
+      "text": "research.apimancy.scoop_void.stage_0",
+      "required_knowledge": [
+        {
+          "type": "theory",
+          "category": "thaumaturge:artifice",
+          "amount": 1
+        },
+        {
+          "type": "observation",
+          "category": "thaumaturge:artifice",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "text": "research.apimancy.scoop_void.stage_1",
+      "recipes": [
+        "apimancy:thaumaturge/arcane/void_scoop"
+      ]
+    }
+  ],
+  "note_aspects": [
+    {
+      "aspect": "thaumaturge:instrumentum",
+      "amount": 4
+    },
+    {
+      "aspect": "thaumaturge:alienis",
+      "amount": 4
+    },
+    {
+      "aspect": "thaumaturge:aer",
+      "amount": 3
+    }
+  ],
+  "complexity": 2,
+  "meta": [
+    "hidden"
+  ]
+}

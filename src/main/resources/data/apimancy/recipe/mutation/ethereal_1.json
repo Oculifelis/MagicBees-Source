@@ -1,0 +1,7 @@
+{
+  "type": "complicated_bees:mutation",
+  "chance": 0.07,
+  "first": "apimancy:arcane",
+  "result": "apimancy:ethereal",
+  "second": "apimancy:supernatural"
+}

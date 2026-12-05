@@ -1,0 +1,13 @@
+{
+  "type": "complicated_bees:mutation",
+  "chance": 0.07,
+  "first": "apimancy:skulking",
+  "result": "apimancy:big_bad",
+  "second": "apimancy:mysterious",
+  "conditions": {
+    "apimancy:moon_phase": {
+      "from": 0,
+      "to": 0
+    }
+  }
+}

@@ -1,7 +1,0 @@
-{
-  "type": "complicated_bees:mutation",
-  "chance": 0.08,
-  "first": "magicbees:oblivion",
-  "result": "magicbees:abandoned",
-  "second": "magicbees:nameless"
-}

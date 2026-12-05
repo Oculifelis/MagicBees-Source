@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "apimancy:essence_false_life",
+    "apimancy:magic_frame"
+  ],
+  "result": {
+    "id": "apimancy:gentle_frame",
+    "count": 1
+  }
+}

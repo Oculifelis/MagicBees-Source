@@ -6,7 +6,7 @@
     }
   ],
   "values": {
-    "magicbees:magic_wax": [
+    "apimancy:magic_wax": [
       {
         "aspect": "thaumaturge:praecantatio",
         "amount": 2
@@ -16,7 +16,7 @@
         "amount": 1
       }
     ],
-    "magicbees:soul_wax": [
+    "apimancy:soul_wax": [
       {
         "aspect": "thaumaturge:spiritus",
         "amount": 2
@@ -26,7 +26,7 @@
         "amount": 1
       }
     ],
-    "magicbees:amnesic_wax": [
+    "apimancy:amnesic_wax": [
       {
         "aspect": "thaumaturge:cognitio",
         "amount": 2
@@ -36,7 +36,7 @@
         "amount": 1
       }
     ],
-    "magicbees:enchanting_drop": [
+    "apimancy:enchanting_drop": [
       {
         "aspect": "thaumaturge:praecantatio",
         "amount": 4
@@ -46,7 +46,7 @@
         "amount": 1
       }
     ],
-    "magicbees:intellect_drop": [
+    "apimancy:intellect_drop": [
       {
         "aspect": "thaumaturge:cognitio",
         "amount": 4
@@ -56,7 +56,7 @@
         "amount": 1
       }
     ],
-    "magicbees:unusual_pollen": [
+    "apimancy:unusual_pollen": [
       {
         "aspect": "thaumaturge:herba",
         "amount": 2
@@ -66,7 +66,7 @@
         "amount": 2
       }
     ],
-    "magicbees:phased_pollen": [
+    "apimancy:phased_pollen": [
       {
         "aspect": "thaumaturge:herba",
         "amount": 2
@@ -76,7 +76,7 @@
         "amount": 2
       }
     ],
-    "magicbees:unstable_propolis": [
+    "apimancy:unstable_propolis": [
       {
         "aspect": "thaumaturge:permutatio",
         "amount": 3
@@ -86,13 +86,13 @@
         "amount": 2
       }
     ],
-    "magicbees:skull_chip": [
+    "apimancy:skull_chip": [
       {
         "aspect": "thaumaturge:mortuus",
         "amount": 2
       }
     ],
-    "magicbees:skull_fragment": [
+    "apimancy:skull_fragment": [
       {
         "aspect": "thaumaturge:mortuus",
         "amount": 8
@@ -102,7 +102,7 @@
         "amount": 2
       }
     ],
-    "magicbees:dragon_dust": [
+    "apimancy:dragon_dust": [
       {
         "aspect": "thaumaturge:alienis",
         "amount": 2
@@ -112,7 +112,7 @@
         "amount": 1
       }
     ],
-    "magicbees:dragon_chunk": [
+    "apimancy:dragon_chunk": [
       {
         "aspect": "thaumaturge:alienis",
         "amount": 8
@@ -122,7 +122,7 @@
         "amount": 4
       }
     ],
-    "magicbees:aromatic_lump": [
+    "apimancy:aromatic_lump": [
       {
         "aspect": "thaumaturge:herba",
         "amount": 2
@@ -132,7 +132,7 @@
         "amount": 2
       }
     ],
-    "magicbees:extended_fertilizer": [
+    "apimancy:extended_fertilizer": [
       {
         "aspect": "thaumaturge:herba",
         "amount": 3
@@ -142,13 +142,13 @@
         "amount": 2
       }
     ],
-    "magicbees:lore_fragment": [
+    "apimancy:lore_fragment": [
       {
         "aspect": "thaumaturge:cognitio",
         "amount": 2
       }
     ],
-    "magicbees:jelly_babies": [
+    "apimancy:jelly_babies": [
       {
         "aspect": "thaumaturge:victus",
         "amount": 1
@@ -158,7 +158,7 @@
         "amount": 1
       }
     ],
-    "magicbees:essence_false_life": [
+    "apimancy:essence_false_life": [
       {
         "aspect": "thaumaturge:victus",
         "amount": 8
@@ -168,7 +168,7 @@
         "amount": 4
       }
     ],
-    "magicbees:essence_shallow_grave": [
+    "apimancy:essence_shallow_grave": [
       {
         "aspect": "thaumaturge:mortuus",
         "amount": 8
@@ -178,7 +178,7 @@
         "amount": 4
       }
     ],
-    "magicbees:essence_lost_time": [
+    "apimancy:essence_lost_time": [
       {
         "aspect": "thaumaturge:vacuos",
         "amount": 6
@@ -192,7 +192,7 @@
         "amount": 4
       }
     ],
-    "magicbees:essence_everlasting_durability": [
+    "apimancy:essence_everlasting_durability": [
       {
         "aspect": "thaumaturge:praemunio",
         "amount": 8
@@ -202,7 +202,7 @@
         "amount": 4
       }
     ],
-    "magicbees:essence_scornful_oblivion": [
+    "apimancy:essence_scornful_oblivion": [
       {
         "aspect": "thaumaturge:vacuos",
         "amount": 12
@@ -216,7 +216,7 @@
         "amount": 6
       }
     ],
-    "magicbees:essence_fickle_permanence": [
+    "apimancy:essence_fickle_permanence": [
       {
         "aspect": "thaumaturge:permutatio",
         "amount": 8
@@ -226,7 +226,7 @@
         "amount": 4
       }
     ],
-    "magicbees:dimensional_singularity": [
+    "apimancy:dimensional_singularity": [
       {
         "aspect": "thaumaturge:alienis",
         "amount": 16
@@ -240,7 +240,7 @@
         "amount": 8
       }
     ],
-    "magicbees:air_propolis": [
+    "apimancy:air_propolis": [
       {
         "aspect": "thaumaturge:aer",
         "amount": 2
@@ -250,7 +250,7 @@
         "amount": 1
       }
     ],
-    "magicbees:fire_propolis": [
+    "apimancy:fire_propolis": [
       {
         "aspect": "thaumaturge:ignis",
         "amount": 2
@@ -260,7 +260,7 @@
         "amount": 1
       }
     ],
-    "magicbees:water_propolis": [
+    "apimancy:water_propolis": [
       {
         "aspect": "thaumaturge:aqua",
         "amount": 2
@@ -270,7 +270,7 @@
         "amount": 1
       }
     ],
-    "magicbees:earth_propolis": [
+    "apimancy:earth_propolis": [
       {
         "aspect": "thaumaturge:terra",
         "amount": 2
@@ -280,7 +280,7 @@
         "amount": 1
       }
     ],
-    "magicbees:order_propolis": [
+    "apimancy:order_propolis": [
       {
         "aspect": "thaumaturge:ordo",
         "amount": 2
@@ -290,7 +290,7 @@
         "amount": 1
       }
     ],
-    "magicbees:chaos_propolis": [
+    "apimancy:chaos_propolis": [
       {
         "aspect": "thaumaturge:perditio",
         "amount": 2
@@ -300,43 +300,43 @@
         "amount": 1
       }
     ],
-    "magicbees:air_dust": [
+    "apimancy:air_dust": [
       {
         "aspect": "thaumaturge:aer",
         "amount": 3
       }
     ],
-    "magicbees:fire_dust": [
+    "apimancy:fire_dust": [
       {
         "aspect": "thaumaturge:ignis",
         "amount": 3
       }
     ],
-    "magicbees:water_dust": [
+    "apimancy:water_dust": [
       {
         "aspect": "thaumaturge:aqua",
         "amount": 3
       }
     ],
-    "magicbees:earth_dust": [
+    "apimancy:earth_dust": [
       {
         "aspect": "thaumaturge:terra",
         "amount": 3
       }
     ],
-    "magicbees:order_dust": [
+    "apimancy:order_dust": [
       {
         "aspect": "thaumaturge:ordo",
         "amount": 3
       }
     ],
-    "magicbees:chaos_dust": [
+    "apimancy:chaos_dust": [
       {
         "aspect": "thaumaturge:perditio",
         "amount": 3
       }
     ],
-    "magicbees:thaumium_scoop": [
+    "apimancy:thaumium_scoop": [
       {
         "aspect": "thaumaturge:instrumentum",
         "amount": 3
@@ -350,7 +350,7 @@
         "amount": 1
       }
     ],
-    "magicbees:void_scoop": [
+    "apimancy:void_scoop": [
       {
         "aspect": "thaumaturge:instrumentum",
         "amount": 3
@@ -364,7 +364,7 @@
         "amount": 1
       }
     ],
-    "magicbees:vis_aura_provider": [
+    "apimancy:vis_aura_provider": [
       {
         "aspect": "thaumaturge:praecantatio",
         "amount": 6
@@ -382,7 +382,7 @@
         "amount": 2
       }
     ],
-    "magicbees:apimancers_drainer": [
+    "apimancy:apimancers_drainer": [
       {
         "aspect": "thaumaturge:praecantatio",
         "amount": 8
@@ -398,6 +398,50 @@
       {
         "aspect": "thaumaturge:vacuos",
         "amount": 4
+      }
+    ],
+    "apimancy:diamond_shard": [
+      {
+        "aspect": "thaumaturge:desiderium",
+        "amount": 1
+      },
+      {
+        "aspect": "thaumaturge:ordo",
+        "amount": 1
+      }
+    ],
+    "apimancy:emerald_shard": [
+      {
+        "aspect": "thaumaturge:desiderium",
+        "amount": 2
+      }
+    ],
+    "apimancy:bee_ring": [
+      {
+        "aspect": "thaumaturge:bestia",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:metallum",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:desiderium",
+        "amount": 1
+      }
+    ],
+    "apimancy:blood_soaked_frame": [
+      {
+        "aspect": "thaumaturge:victus",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:mortuus",
+        "amount": 1
+      },
+      {
+        "aspect": "thaumaturge:bestia",
+        "amount": 1
       }
     ]
   }

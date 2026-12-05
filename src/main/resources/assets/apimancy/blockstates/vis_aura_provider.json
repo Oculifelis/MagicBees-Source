@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "apimancy:block/vis_aura_provider"
+    }
+  }
+}

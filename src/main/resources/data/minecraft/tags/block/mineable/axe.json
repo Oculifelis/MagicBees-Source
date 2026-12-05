@@ -1,7 +1,7 @@
 {
   "values": [
     {
-      "id": "magicbees:vis_aura_provider",
+      "id": "apimancy:vis_aura_provider",
       "required": false
     }
   ]

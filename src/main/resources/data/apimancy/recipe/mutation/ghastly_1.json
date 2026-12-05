@@ -1,0 +1,7 @@
+{
+  "type": "complicated_bees:mutation",
+  "chance": 0.09,
+  "first": "apimancy:batty",
+  "result": "apimancy:ghastly",
+  "second": "apimancy:ethereal"
+}

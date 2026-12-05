@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "gwg",
+    "wcw",
+    "gwg"
+  ],
+  "key": {
+    "g": "#c:glass_blocks",
+    "w": "apimancy:soul_wax",
+    "c": "#minecraft:small_flowers"
+  },
+  "result": {
+    "id": "apimancy:essence_false_life",
+    "count": 1
+  }
+}

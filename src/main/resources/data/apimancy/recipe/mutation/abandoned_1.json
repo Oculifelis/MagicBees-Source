@@ -1,0 +1,7 @@
+{
+  "type": "complicated_bees:mutation",
+  "chance": 0.08,
+  "first": "apimancy:oblivion",
+  "result": "apimancy:abandoned",
+  "second": "apimancy:nameless"
+}

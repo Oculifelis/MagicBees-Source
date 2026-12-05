@@ -1,3 +1,6 @@
 - Fixed four blocks showing as missing items on 1.21.1
 - Fixed the vampiric bee missing on 1.21.1 with Witchery
 - Changed the NeoForge requirement to accept older stable builds
+- Fixed two frame research pages listing a recipe that does not exist
+- Added Thaumaturge aspects to the bee ring, the blood-soaked frame and the shards
+- Changed the mod's name to Apimancy

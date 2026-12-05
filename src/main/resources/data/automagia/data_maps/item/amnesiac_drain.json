@@ -7,10 +7,10 @@
   ],
   "replace": false,
   "values": {
-    "magicbees:intellect_drop": {
+    "apimancy:intellect_drop": {
       "points": 3
     },
-    "magicbees:enchanting_drop": {
+    "apimancy:enchanting_drop": {
       "points": 8
     }
   }

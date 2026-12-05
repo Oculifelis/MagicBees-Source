@@ -1,0 +1,12 @@
+{
+  "type": "complicated_bees:mutation",
+  "chance": 0.07,
+  "first": "apimancy:ghastly",
+  "result": "apimancy:smouldering",
+  "second": "apimancy:hateful",
+  "conditions": {
+    "complicated_bees:biome": {
+      "biome": "#minecraft:is_nether"
+    }
+  }
+}

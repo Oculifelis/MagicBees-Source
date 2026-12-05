@@ -1,0 +1,7 @@
+{
+  "type": "complicated_bees:mutation",
+  "chance": 0.12,
+  "first": "apimancy:sorcerous",
+  "result": "apimancy:eldritch",
+  "second": "complicated_bees:cultivated"
+}

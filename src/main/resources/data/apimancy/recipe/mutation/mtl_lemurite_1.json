@@ -1,0 +1,18 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "metallurgy"
+    }
+  ],
+  "type": "complicated_bees:mutation",
+  "chance": 0.07,
+  "first": "apimancy:mtl_shadow_iron",
+  "result": "apimancy:mtl_lemurite",
+  "second": "apimancy:silver",
+  "conditions": {
+    "complicated_bees:dimension": {
+      "dimension": "minecraft:the_nether"
+    }
+  }
+}

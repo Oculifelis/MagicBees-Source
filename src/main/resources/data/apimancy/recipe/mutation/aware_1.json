@@ -1,0 +1,7 @@
+{
+  "type": "complicated_bees:mutation",
+  "chance": 0.1,
+  "first": "apimancy:ethereal",
+  "result": "apimancy:aware",
+  "second": "apimancy:attuned"
+}

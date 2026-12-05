@@ -1,0 +1,53 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "thaumaturge"
+    }
+  ],
+  "category": "apimancy:apimancy",
+  "name": "research.apimancy.frame_magic.title",
+  "parents": [
+    "apimancy:root"
+  ],
+  "column": -2,
+  "row": 1,
+  "icons": [
+    "apimancy:magic_frame"
+  ],
+  "stages": [
+    {
+      "text": "research.apimancy.frame_magic.stage_0",
+      "required_knowledge": [
+        {
+          "type": "theory",
+          "category": "thaumaturge:artifice",
+          "amount": 1
+        },
+        {
+          "type": "observation",
+          "category": "thaumaturge:artifice",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "text": "research.apimancy.frame_magic.stage_1",
+      "recipes": [
+        "apimancy:thaumaturge/arcane/magic_frame",
+        "apimancy:magic_frame"
+      ]
+    }
+  ],
+  "note_aspects": [
+    {
+      "aspect": "thaumaturge:instrumentum",
+      "amount": 3
+    },
+    {
+      "aspect": "thaumaturge:praemunio",
+      "amount": 3
+    }
+  ],
+  "complexity": 1
+}

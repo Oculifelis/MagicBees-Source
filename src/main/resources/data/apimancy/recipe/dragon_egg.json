@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ccc",
+    "cec",
+    "ccc"
+  ],
+  "key": {
+    "c": "apimancy:dragon_chunk",
+    "e": "apimancy:essence_false_life"
+  },
+  "result": {
+    "id": "minecraft:dragon_egg",
+    "count": 1
+  }
+}

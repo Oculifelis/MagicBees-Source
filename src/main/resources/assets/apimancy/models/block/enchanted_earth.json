@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "apimancy:block/enchanted_earth_top",
+    "side": "apimancy:block/enchanted_earth",
+    "bottom": "apimancy:block/enchanted_earth"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "thaumaturge"
+    }
+  ],
+  "type": "complicated_bees:mutation",
+  "chance": 0.08,
+  "first": "apimancy:ethereal",
+  "result": "apimancy:order",
+  "second": "apimancy:arcane",
+  "conditions": {
+    "complicated_bees:block_under": {
+      "block": "thaumaturge:crystal_ordo"
+    }
+  }
+}

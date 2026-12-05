@@ -1,0 +1,57 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "thaumaturge"
+    }
+  ],
+  "category": "apimancy:apimancy",
+  "name": "research.apimancy.scoop.title",
+  "parents": [
+    "apimancy:root",
+    "thaumaturge:metallurgy"
+  ],
+  "column": -2,
+  "row": -3,
+  "icons": [
+    "apimancy:thaumium_scoop"
+  ],
+  "stages": [
+    {
+      "text": "research.apimancy.scoop.stage_0",
+      "required_knowledge": [
+        {
+          "type": "theory",
+          "category": "thaumaturge:artifice",
+          "amount": 1
+        },
+        {
+          "type": "observation",
+          "category": "thaumaturge:artifice",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "text": "research.apimancy.scoop.stage_1",
+      "recipes": [
+        "apimancy:thaumaturge/arcane/thaumium_scoop"
+      ]
+    }
+  ],
+  "note_aspects": [
+    {
+      "aspect": "thaumaturge:instrumentum",
+      "amount": 4
+    },
+    {
+      "aspect": "thaumaturge:praecantatio",
+      "amount": 3
+    },
+    {
+      "aspect": "thaumaturge:aer",
+      "amount": 3
+    }
+  ],
+  "complexity": 1
+}

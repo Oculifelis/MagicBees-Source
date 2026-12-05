@@ -1,0 +1,7 @@
+{
+  "type": "complicated_bees:mutation",
+  "chance": 0.09,
+  "first": "apimancy:unusual",
+  "result": "apimancy:crumbling",
+  "second": "apimancy:mutable"
+}

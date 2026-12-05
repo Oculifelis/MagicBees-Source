@@ -1,0 +1,12 @@
+{
+  "type": "complicated_bees:mutation",
+  "chance": 0.15,
+  "first": "apimancy:chicken",
+  "result": "apimancy:catty",
+  "second": "apimancy:spidery",
+  "conditions": {
+    "complicated_bees:biome": {
+      "biome": "#minecraft:is_jungle"
+    }
+  }
+}

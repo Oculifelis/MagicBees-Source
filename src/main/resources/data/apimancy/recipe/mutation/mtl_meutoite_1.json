@@ -1,0 +1,22 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "metallurgy"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "thaumaturge"
+    }
+  ],
+  "type": "complicated_bees:mutation",
+  "chance": 0.04,
+  "first": "apimancy:mtl_eximite",
+  "result": "apimancy:mtl_meutoite",
+  "second": "apimancy:void",
+  "conditions": {
+    "complicated_bees:dimension": {
+      "dimension": "minecraft:the_end"
+    }
+  }
+}

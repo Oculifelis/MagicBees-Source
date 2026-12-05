@@ -1,0 +1,53 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "thaumaturge"
+    }
+  ],
+  "category": "apimancy:apimancy",
+  "name": "research.apimancy.essence_armor.title",
+  "parents": [
+    "apimancy:essence_life"
+  ],
+  "column": 5,
+  "row": 0,
+  "icons": [
+    "apimancy:essence_everlasting_durability"
+  ],
+  "stages": [
+    {
+      "text": "research.apimancy.essence_armor.stage_0",
+      "required_knowledge": [
+        {
+          "type": "theory",
+          "category": "thaumaturge:alchemy",
+          "amount": 1
+        },
+        {
+          "type": "observation",
+          "category": "thaumaturge:alchemy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "text": "research.apimancy.essence_armor.stage_1",
+      "recipes": [
+        "apimancy:thaumaturge/crucible/essence_everlasting_durability",
+        "apimancy:resilient_frame"
+      ]
+    }
+  ],
+  "note_aspects": [
+    {
+      "aspect": "thaumaturge:praemunio",
+      "amount": 4
+    },
+    {
+      "aspect": "thaumaturge:praecantatio",
+      "amount": 4
+    }
+  ],
+  "complexity": 2
+}

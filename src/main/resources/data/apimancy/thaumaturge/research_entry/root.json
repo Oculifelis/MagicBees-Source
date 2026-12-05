@@ -1,0 +1,37 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "thaumaturge"
+    }
+  ],
+  "category": "apimancy:apimancy",
+  "name": "research.apimancy.root.title",
+  "parents": [],
+  "column": 0,
+  "row": 0,
+  "icons": [
+    "apimancy:dimensional_singularity"
+  ],
+  "stages": [
+    {
+      "text": "research.apimancy.root.stage_1",
+      "recipes": []
+    }
+  ],
+  "note_aspects": [
+    {
+      "aspect": "thaumaturge:herba",
+      "amount": 4
+    },
+    {
+      "aspect": "thaumaturge:bestia",
+      "amount": 4
+    }
+  ],
+  "complexity": 1,
+  "meta": [
+    "round",
+    "spiky"
+  ]
+}

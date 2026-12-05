@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "apimancy:essence_lost_time",
+    "apimancy:magic_frame"
+  ],
+  "result": {
+    "id": "apimancy:temporal_frame",
+    "count": 1
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "type": "complicated_bees:mutation",
+  "chance": 0.14,
+  "first": "apimancy:skulking",
+  "result": "apimancy:brainy",
+  "second": "apimancy:mutable"
+}

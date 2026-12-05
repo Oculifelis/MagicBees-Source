@@ -1,0 +1,12 @@
+{
+  "type": "complicated_bees:mutation",
+  "chance": 0.13,
+  "first": "apimancy:pork",
+  "result": "apimancy:sheepish",
+  "second": "apimancy:skulking",
+  "conditions": {
+    "complicated_bees:biome": {
+      "biome": "#c:is_plains"
+    }
+  }
+}

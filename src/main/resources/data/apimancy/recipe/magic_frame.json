@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "www",
+    "wfw",
+    "www"
+  ],
+  "key": {
+    "w": "apimancy:magic_wax",
+    "f": "complicated_bees:frame"
+  },
+  "result": {
+    "id": "apimancy:magic_frame",
+    "count": 1
+  }
+}

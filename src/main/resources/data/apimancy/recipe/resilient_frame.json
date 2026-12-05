@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "apimancy:essence_everlasting_durability",
+    "apimancy:magic_frame"
+  ],
+  "result": {
+    "id": "apimancy:resilient_frame",
+    "count": 1
+  }
+}

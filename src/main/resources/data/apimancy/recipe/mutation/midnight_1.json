@@ -1,0 +1,16 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "rootsclassic"
+    }
+  ],
+  "type": "complicated_bees:mutation",
+  "chance": 0.08,
+  "first": "apimancy:druidic",
+  "result": "apimancy:midnight",
+  "second": "apimancy:skulking",
+  "conditions": {
+    "complicated_bees:nighttime": {}
+  }
+}
