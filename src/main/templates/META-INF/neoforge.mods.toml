@@ -5,13 +5,13 @@ license="${mod_license}"
 [[mods]]
 modId="${mod_id}"
 version="${mod_version}"
-logoFile="magicbees_logo.png"
+logoFile="apimancy_logo.png"
 logoBlur=false
 displayName="${mod_name}"
 authors="MysteriousAges (original Magic Bees), GTNH team (1.7.10 maintenance), Oculifelis (port for Complicated Bees)"
 credits="Original mod and textures by MysteriousAges and contributors (WTFPL). GTNewHorizons/MagicBees maintainers. Complicated Bees by accbdd (some product sprites recoloured from it, MIT). Some item sprites recoloured from Malcolm Riley's unused-textures (github.com/malcolmriley/unused-textures, CC BY 4.0). Thaumaturge by Leclowndu93150 and contributors."
 description='''
-A port of Magic Bees (Forestry addon, GTNH 2.10.13) to Complicated Bees on NeoForge 1.21.1.
+Apimancy is a port of Magic Bees (Forestry addon, GTNH 2.10.13) to Complicated Bees on NeoForge 1.21.1.
 Phase 1: the core magic species, their combs, waxes, drops, frames and nests. Ars Magica Legacy bees load when that mod is present.
 '''
 

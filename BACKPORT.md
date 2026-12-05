@@ -11,11 +11,11 @@ The 26.1.2 build in the repo root is untouched.
 - While copying, recipe JSON under `data/*/recipe/` is turned into the 1.21.1 ingredient format
   (`"minecraft:stick"` becomes `{"item": ...}`, `"#c:ingots/iron"` becomes `{"tag": ...}`,
   `neoforge:ingredient_type` becomes `type`). Complicated Bees mutation recipes are left alone.
-- `assets/magicbees/items/**` (26.x client item definitions) and `pack.mcmeta` are not copied;
+- `assets/apimancy/items/**` (26.x client item definitions) and `pack.mcmeta` are not copied;
   1.21.1 reads `models/item` directly and has its own `pack.mcmeta` here (pack format 48).
 - Dependency jars go in `libs/` (not committed); `libs/README.md` lists them.
 
-Build: `.\gradlew.bat build` in this folder. Jar: `build/libs/magicbees-1.21.1-<version>.jar`.
+Build: `.\gradlew.bat build` in this folder. Jar: `build/libs/apimancy-1.21.1-<version>.jar`.
 
 ## API differences handled by overrides
 
